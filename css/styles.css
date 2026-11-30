@@ -2,24 +2,24 @@
 @import url('https://fonts.googleapis.com/css?family=proxima-nova:400,400i,700&display=swap');
 
 h1 {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   color: #2C3F50; /*#0E4D6D; */
   text-align: left;
 }
 
 h2 {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   color: #2C3F50;
   font-size: 1.2em;
 }
 
 h3 {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   color: #2C3F50;
 }
 
 h4 {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   color: #2C3F50;
 }
 
@@ -28,18 +28,18 @@ a {
 }
 
 p {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   font-size: 0.9em;
   text-align: left;
 }
 
 ul {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   font-size: 0.9em;  
 }
 
 ol {
-  font: proxima-nova;
+  font-family: "proxima-nova", sans-serif;
   font-size: 0.9em;  
 }
 
